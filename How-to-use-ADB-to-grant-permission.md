@@ -60,37 +60,37 @@ _Screenshots taken on a virtulabox with Windows 10._
 
 Use the file manager to navigate to the folder where the zip package has been downloaded.
 
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_01_windows10.png)
+![](https://github.com/rascarlo/GranularImmersiveMode/blob/master/adb_process_windows_10/adb_process_01_windows10.png)
 
 Extract the zip package.
 
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_02_windows10.png)
+![](https://github.com/rascarlo/GranularImmersiveMode/blob/master/adb_process_windows_10/adb_process_02_windows10.png)
 
 Enter the folder of the extracted package.
 
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_03_windows10.png)
+![](https://github.com/rascarlo/GranularImmersiveMode/blob/master/adb_process_windows_10/adb_process_03_windows10.png)
 
 
 Open PowerShell window here. You can use SHIFT+right click. Or you can search the internet if you like to read more about it.
 
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_04_windows10.png)
+![](https://github.com/rascarlo/GranularImmersiveMode/blob/master/adb_process_windows_10/adb_process_04_windows10.png)
 
 This is the PowerShell window.
 
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_05_windows10.png)
+![](https://github.com/rascarlo/GranularImmersiveMode/blob/master/adb_process_windows_10/adb_process_05_windows10.png)
 
 Enter the following command and hit ENTER:
 
 `.\adb devices`
 
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_06_windows10.png)
+![](https://github.com/rascarlo/GranularImmersiveMode/blob/master/adb_process_windows_10/adb_process_06_windows10.png)
 
 
 Enter the following command and hit ENTER:
 
 `.\adb shell pm grant com.rascarlo.granular.immersive.mode android.permission.WRITE_SECURE_SETTINGS`
 
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_07_windows10.png)
+![](https://github.com/rascarlo/GranularImmersiveMode/blob/master/adb_process_windows_10/adb_process_07_windows10.png)
 
 ___
 
