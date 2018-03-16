@@ -1,3 +1,5 @@
+**You must have developer options and USB debugging enabled on the device.**
+
 Download the official package for your OS from the [Android Developer Web site](https://developer.android.com/studio/releases/platform-tools.html).
 
 Extract the downloaded zip package.
@@ -56,7 +58,7 @@ If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** and/or **a
 
 ### Windows 10
 
-_Screenshots taken on a virtulabox with Windows 10._
+_Screenshots taken on a virtualbox with Windows 10._
 
 Use the file manager to navigate to the folder where the zip package has been downloaded.
 
