@@ -56,6 +56,8 @@ adb shell dumpsys package com.rascarlo.granular.immersive.mode
 If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** and/or **android.permission.DUMP: granted=true** in the install permissions list, you are done.
 
 
+***
+
 ### Windows 10
 
 _Screenshots taken on a virtualbox with Windows 10._
