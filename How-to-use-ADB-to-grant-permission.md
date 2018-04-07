@@ -27,6 +27,10 @@ Enter this command in a terminal session:
 adb devices
 ```
 
+You should see your device in the list of devices attached. 
+
+If the device is listed as unauthorized, check the device for a confirmation dialog.
+
 **Grant WRITE_SECURE_SETTINGS permission**  
 
 Enter this command in a terminal session:
@@ -79,6 +83,9 @@ Enter the following command and hit ENTER:
 
 ![](https://github.com/rascarlo/GranularImmersiveMode/blob/master/adb_process_windows_10/adb_process_06_windows10.png)
 
+You should see your device in the list of devices attached. 
+
+If the device is listed as unauthorized, check the device for a confirmation dialog.
 
 Enter the following command and hit ENTER:
 
