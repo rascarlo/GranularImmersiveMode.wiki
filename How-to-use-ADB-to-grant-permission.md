@@ -27,12 +27,6 @@ Enter this command in a terminal session:
 adb devices
 ```
 
-_This is how the output should look like:_
-
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_01_linux.png)
-
-
-
 **Grant WRITE_SECURE_SETTINGS permission**  
 
 Enter this command in a terminal session:
@@ -40,10 +34,6 @@ Enter this command in a terminal session:
 ```
 adb shell pm grant com.rascarlo.granular.immersive.mode android.permission.WRITE_SECURE_SETTINGS
 ```
-
-_This is how the output should look like:_
-
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_02_linux.png)
 
 **Check for granted permissions**  
 
