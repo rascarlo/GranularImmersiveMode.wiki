@@ -6,9 +6,9 @@ Extract the downloaded zip package.
 
 Follow the steps for your OS:
 
-* [Linux](https://github.com/TilesOrganization/support/wiki/How-to-use-ADB-to-grant-permissions/#linux)
+* [Linux](https://github.com/rascarlo/GranularImmersiveMode/wiki/How-to-use-ADB-to-grant-permission#linux)
 
-* [Windows 10](https://github.com/TilesOrganization/support/wiki/How-to-use-ADB-to-grant-permissions/#windows-10)
+* [Windows 10](https://github.com/rascarlo/GranularImmersiveMode/wiki/How-to-use-ADB-to-grant-permission#windows-10)
 
 
 ***
