@@ -39,17 +39,6 @@ Enter this command in a terminal session:
 adb shell pm grant com.rascarlo.granular.immersive.mode android.permission.WRITE_SECURE_SETTINGS
 ```
 
-**Check for granted permissions**  
-
-Enter this command in a terminal session:
-
-```
-adb shell dumpsys package com.rascarlo.granular.immersive.mode
-```
-
-If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** and/or **android.permission.DUMP: granted=true** in the install permissions list, you are done.
-
-
 ***
 
 ### Windows 10
