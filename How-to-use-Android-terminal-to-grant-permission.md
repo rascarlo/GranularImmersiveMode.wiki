@@ -19,16 +19,6 @@ Enter this command in a terminal session:
 pm grant com.rascarlo.granular.immersive.mode android.permission.WRITE_SECURE_SETTINGS
 ```
 
-**Check for granted permissions**  
-
-Enter this command in a terminal session:
-
-```
-dumpsys package com.rascarlo.granular.immersive.mode
-```
-
-If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** and/or **android.permission.DUMP: granted=true** in the install permissions list, you are done.
-
 ___
 
 **Official SDK Platform Tools**  is available for Windows, Mac and Linux [here](https://developer.android.com/studio/releases/platform-tools.html)
