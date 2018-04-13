@@ -19,7 +19,9 @@ Enter this command in a terminal session:
 pm grant com.rascarlo.granular.immersive.mode android.permission.WRITE_SECURE_SETTINGS
 ```
 
+
 ___
+
 
 **Official SDK Platform Tools**  is available for Windows, Mac and Linux [here](https://developer.android.com/studio/releases/platform-tools.html)
 
