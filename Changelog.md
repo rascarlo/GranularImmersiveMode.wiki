@@ -1,4 +1,4 @@
-# **Version Name 0.2.1**
+# **Version Name 0.2.2**
 Versione Code 4 - _Apr 17, 2018_
 * Immersive mode for single app (hide system bars/hide status bar/hide navigation bar). Yes!.
 * Major UI/UX tweaks.
