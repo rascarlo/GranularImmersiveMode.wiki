@@ -1,5 +1,5 @@
 # **Version Name 0.2.3**
-Versione Code 5 - _October 26, 2018_
+Version Code 5 - _October 26, 2018_
 * Target API 28, Android Pie.
 * Minor UI/UX tweaks.
 * Performance improvements.
@@ -9,7 +9,7 @@ Versione Code 5 - _October 26, 2018_
 
 
 # **Version Name 0.2.2**
-Versione Code 4 - _Apr 17, 2018_
+Version Code 4 - _Apr 17, 2018_
 * Immersive mode for single app (hide system bars/hide status bar/hide navigation bar). Yes!.
 * Major UI/UX tweaks.
 * Major performance improvements.
